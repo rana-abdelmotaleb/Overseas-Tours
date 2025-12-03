@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overseas Tours</title>
+  <link rel="shortcut icon" href="./img/logo.png" type="image/x-icon" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:wght@400;700;900&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="css/all.min.css" />
+
+  <!-- Custom Style -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar">
+  <main>
+    <!-- ===== NAVBAR ===== -->
+ <nav id="navbar" class="navbar navbar-expand-lg fixed-top navbar-custom shadow-lg py-2">
+  <div class="container">
+    
+    <a class="navbar-brand d-flex align-items-center text-white text-uppercase" href="#">
+      <img src="./img/logo.png" alt="Overseas Tours Logo" width="65" height="65" class="me-2" />
+      Overseas Tours
+    </a>
+
+    <button class="navbar-toggler" 
+            type="button" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" 
+            aria-expanded="false" 
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto gap-lg-4  mb-2 mb-lg-0 text-center text-lg-start">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+    <!-- ===== HERO SECTION ===== -->
+<section class="hero position-relative vh-100 overflow-hidden" id="home">
+  <video autoplay muted loop playsinline class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+    <source src="./video/10672867-hd_1920_1080_30fps.mp4" type="video/mp4" />
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content d-flex flex-column justify-content-center align-items-center text-center h-100 text-white">
+
+    <h1 class="display-1 display-md-2 display-sm-4 fw-bold" style="font-family: var(--header-font);">
+      Explore the World with Us
+    </h1>
+    <p class="fs-2 fs-sm-5 mt-2">Your Journey Starts Here</p>
+  </div>
+</section>
+
+    <!-- ===== About SECTION ===== -->
+    <section id="about" class="about-section py-5">
+      <div class="container pt-5">
+        <div class="row align-items-center">
+          <div class="col-12 col-md-6">
+            <div class="about-text">
+              <h2 class="text-uppercase fw-bolder mb-3">About <span style="color: var(--secondary-color)">Overseas Tours</span></h2>
+              <p>
+                At <strong>Overseas Tours</strong>, we turn your travel dreams into unforgettable adventures.
+                With years of experience in creating customized trips, we offer exclusive journeys
+                to the world’s most breathtaking destinations — from the romantic streets of Paris
+                and the magic of Disneyland, to the stunning beaches of the Maldives and the
+                vibrant culture of Istanbul.
+              </p>
+              <p>
+                Our mission is to make travel simple, joyful, and full of discovery.
+                Wherever you want to go, we’re here to plan every detail with care,
+                so you can focus on what truly matters — enjoying every moment of your trip.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 text-center about-image">
+            <img src="img/undefined.jpg" alt="Travel Around the World" class="img-fluid rounded-4 shadow-lg"
+              style="max-width: 70%;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== services SECTION ===== -->
+
+    <section id="services" class="services-section py-5 ">
+      <section class="tours py-5" id="tours">
+        <div class="container text-center pt-3">
+          <h2 class="section-title display-5 fw-bolder mb-4">Popular Tours</h2>
+          <p class="section-subtitle mb-4 fs-6">
+            Discover the world with us — unforgettable adventures await.
+          </p>
+
+          <div id="toursCarousel" class="carousel slide " data-bs-ride="carousel">
+            <div class="carousel-inner py-5">
+
+              <!-- SLIDE 1 -->
+              <div class="carousel-item active">
+                <div class="cards-wrapper d-flex justify-content-center flex-wrap gap-4">
+
+                  <div class="card tour-card border-0 rounded-4 overflow-hidden bg-white shadow-lg animate">
+                    <img src="./img/desny.jpg" class="card-img-top" alt="Disneyland">
+                    <div class="card-body p-4">
+                      <h5 class="card-title fw-bold fs-5">Disneyland Adventure</h5>
+                      <p class="card-text my-2">5 Days – Family Package</p>
+                      <p class="price fw-bold fs-6">$1,200</p>
+                      <a href="#" class="btn btn-primary border-0 fw-semibold">View Details</a>
+                    </div>
+                  </div>
+
+                  <div class="card tour-card border-0 rounded-4 overflow-hidden bg-white shadow-lg animate">
+                    <img src="./img/london (1).jpg" class="card-img-top" alt="London">
+                    <div class="card-body p-4">
+                      <h5 class="card-title fw-bold fs-5">London Experience</h5>
+                      <p class="card-text my-2">4 Days – City Tour</p>
+                      <p class="price fw-bold fs-6">$950</p>
+                      <a href="#" class="btn btn-primary border-0 fw-semibold">View Details</a>
+                    </div>
+                  </div>
+
+                  <div class="card tour-card border-0 rounded-4 overflow-hidden bg-white shadow-lg animate">
+                    <img src="./img/astumbole.jpg" class="card-img-top" alt="Istanbul">
+                    <div class="card-body p-4">
+                      <h5 class="card-title fw-bold fs-5">Istanbul Getaway</h5>
+                      <p class="card-text my-2">6 Days – Cultural Trip</p>
+                      <p class="price fw-bold fs-6">$1,100</p>
+                      <a href="#" class="btn btn-primary border-0 fw-semibold">View Details</a>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- SLIDE 2 -->
+              <div class="carousel-item">
+                <div class="cards-wrapper d-flex justify-content-center flex-wrap gap-4">
+
+                  <div class="card tour-card border-0 rounded-4 overflow-hidden bg-white shadow-lg animate">
+                    <img src="./img/maldive.jpg" class="card-img-top" alt="Maldives">
+                    <div class="card-body p-4">
+                      <h5 class="card-title fw-bold fs-5">Maldives Paradise</h5>
+                      <p class="card-text my-2">7 Days – Luxury Stay</p>
+                      <p class="price fw-bold fs-6">$2,300</p>
+                      <a href="#" class="btn btn-primary border-0 fw-semibold">View Details</a>
+                    </div>
+                  </div>
+
+                  <div class="card tour-card border-0 rounded-4 overflow-hidden bg-white shadow-lg animate">
+                    <img src="./img/parise.jpg" class="card-img-top" alt="Paris">
+                    <div class="card-body p-4">
+                      <h5 class="card-title fw-bold fs-5">Paris Romance</h5>
+                      <p class="card-text my-2">5 Days – Couples Package</p>
+                      <p class="price fw-bold fs-6">$1,800</p>
+                      <a href="#" class="btn btn-primary border-0 fw-semibold">View Details</a>
+                    </div>
+                  </div>
+
+                  <div class="card tour-card border-0 rounded-4 overflow-hidden bg-white shadow-lg animate">
+                    <img src="./img/roma.jpg" class="card-img-top" alt="Rome">
+                    <div class="card-body p-4">
+                      <h5 class="card-title fw-bold fs-5">Rome Discovery</h5>
+                      <p class="card-text my-2">4 Days – History & Art</p>
+                      <p class="price fw-bold fs-6">$1,050</p>
+                      <a href="#" class="btn btn-primary border-0 fw-semibold">View Details</a>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- SLIDE 3 -->
+              <div class="carousel-item">
+                <div class="cards-wrapper d-flex justify-content-center flex-wrap gap-4">
+
+                  <div class="card tour-card border-0 rounded-4 overflow-hidden bg-white shadow-lg animate">
+                    <img src="./img/Switzerland.jpg" class="card-img-top" alt="Switzerland">
+                    <div class="card-body p-4">
+                      <h5 class="card-title fw-bold fs-5">Switzerland Alps</h5>
+                      <p class="card-text my-2">6 Days – Snow Escape</p>
+                      <p class="price fw-bold fs-6">$2,100</p>
+                      <a href="#" class="btn btn-primary border-0 fw-semibold">View Details</a>
+                    </div>
+                  </div>
+
+                  <div class="card tour-card border-0 rounded-4 overflow-hidden bg-white shadow-lg animate">
+                    <img src="./img/greece.jpg" class="card-img-top" alt="Greece">
+                    <div class="card-body p-4">
+                      <h5 class="card-title fw-bold fs-5">Greece Islands</h5>
+                      <p class="card-text my-2">5 Days – Sea & Sun</p>
+                      <p class="price fw-bold fs-6">$1,400</p>
+                      <a href="#" class="btn btn-primary border-0 fw-semibold">View Details</a>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#toursCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#toursCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+        <!-- ===== contact SECTION ===== -->
+
+<div class="contact pt-5" id="contact">
+  <div class="container py-5">
+    <div class="title text-center mb-4">
+      <h1 class="fw-normal mb-5" style="color: var(--main-color)">
+        Need Help? <span style="color: var(--secondary-color)">Contact Us</span>
+      </h1>
+    </div>
+
+    <div class="map mb-4">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13641.490517345543!2d29.982005999589948!3d31.265786430772206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f5daa3e255129f%3A0x4699394e84fcc952!2sSidi%20Beshr%20Bahri%2C%20Montaza%202%2C%20Alexandria%20Governorate!5e0!3m2!1sen!2seg!4v1745621594382!5m2!1sen!2seg" 
+              width="100%" height="350" class="border-0" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col-12 col-md-6">
+        <div class="p-3 bg-light rounded d-flex align-items-start gap-3">
+          <div class="icon d-flex justify-content-center align-items-center rounded-circle fs-3">
+            <i class="fa-regular fa-map"></i>
+          </div>
+          <div>
+            <h5 class="fw-bold mb-1">Our Address</h5>
+            <p class="mb-0">A108 Adam Street, New York, NY 535022</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="p-3 bg-light rounded d-flex align-items-start gap-3">
+          <div class="icon d-flex justify-content-center align-items-center rounded-circle fs-3">
+            <i class="fa-regular fa-envelope"></i>
+          </div>
+          <div>
+            <h5 class="fw-bold mb-1">Email Us</h5>
+            <p class="mb-0">contact@example.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="p-3 bg-light rounded d-flex align-items-start gap-3">
+          <div class="icon d-flex justify-content-center align-items-center rounded-circle fs-3">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div>
+            <h5 class="fw-bold mb-1">Call Us</h5>
+            <p class="mb-0">+1 5589 55488 55</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="p-3 bg-light rounded d-flex align-items-start gap-3">
+          <div class="icon d-flex justify-content-center align-items-center rounded-circle fs-3">
+            <i class="fa-solid fa-share-nodes"></i>
+          </div>
+          <div>
+            <h5 class="fw-bold mb-1">Opening Hours</h5>
+            <p class="mb-0"><strong>Mon-Sat:</strong> 11AM - 23PM; <strong>Sunday:</strong> Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <form class="row g-3">
+      <div class="col-md-6">
+        <input type="text" class="form-control" placeholder="Your Name" required>
+      </div>
+      <div class="col-md-6">
+        <input type="email" class="form-control" placeholder="Your Email" required>
+      </div>
+      <div class="col-12">
+        <input type="text" class="form-control" placeholder="Subject" required>
+      </div>
+      <div class="col-12">
+        <textarea class="form-control" placeholder="Message" rows="5" required></textarea>
+      </div>
+      <div class="col-12 text-center">
+        <button type="submit" class="btn btn-primary rounded-pill px-5">SEND MESSAGE</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+     <!-- ===== footer SECTION ===== -->
+
+<footer style="background: rgba(15, 25, 35, 0.8);" class="lowerfooter text-center text-light p-3">
+  <div class="upper-footer my-4">
+    <a class="fb px-2" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+    <a class="x px-2" href="#"><i class="fa-brands fa-twitter"></i></a>
+    <a class="go px-2" href="#"><i class="fa-brands fa-google"></i></a>
+    <a class="gh px-2" href="#"><i class="fa-brands fa-github"></i></a>
+  </div>
+  <div class="lower-footer pb-5">
+    <p class="mb-0">Copy Right 2018 © By <a href="#" class="sty">Theme-fair</a> All Rights Reserved</p>
+  </div>
+</footer>
+
+
+  </main>
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/index.js"></script>
+</body>
+
+</html>
